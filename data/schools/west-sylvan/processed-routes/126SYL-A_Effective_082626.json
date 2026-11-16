@@ -98,10 +98,25 @@
     },
     {
       "id": "stop-8",
-      "address": "NW Mill Ridge Rd. & NW Engleman St. [NW]",
-      "time": "8:43 am",
+      "address": "NW Miller Rd. & NW Durrett St. (forest Park) [NW]",
+      "time": "8:42 am",
       "direction": "NW",
-      "originalLine": "8:43 amNW MILL RIDGE RD @ NW ENGLEMAN ST [NW]126SYL-A(7)Stop Order #:",
+      "originalLine": "8:42 amNW MILLER RD @ NW DURRETT ST (FOREST PARK) [NW]126SYL-A(7)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.7791129,
+        45.5422376
+      ],
+      "displayName": "NW Durrett St & NW Miller Rd, Portland, OR 97229, USA",
+      "placeId": "EjVOVyBEdXJyZXR0IFN0ICYgTlcgTWlsbGVyIFJkLCBQb3J0bGFuZCwgT1IgOTcyMjksIFVTQSJmImQKFAoSCZtZ9Yn7CJVUEflu5WiBv2WGEhQKEgmbWfWJ-wiVVBH5buVogb9lhhoUChIJWWw9DvwIlVQRZexs5sfLM7MaFAoSCaFLukQECZVUEX3R3pInN931IgoNqDElGxXnZNG2",
+      "neighborhood": "Northwest Portland"
+    },
+    {
+      "id": "stop-9",
+      "address": "NW Mill Ridge Rd. & NW Engleman St. [NW]",
+      "time": "8:44 am",
+      "direction": "NW",
+      "originalLine": "8:44 amNW MILL RIDGE RD @ NW ENGLEMAN ST [NW]126SYL-A(8)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.7800034,
@@ -112,26 +127,11 @@
       "neighborhood": "Northwest Portland"
     },
     {
-      "id": "stop-9",
-      "address": "NW Engleman St. & NW Mayfield Rd. (north) [W]",
-      "time": "8:44 am",
-      "direction": "W",
-      "originalLine": "8:44 amNW ENGLEMAN ST @NW MAYFIELD RD (NORTH) [W]126SYL-A(8)Stop Order #:",
-      "skipGeocoding": false,
-      "coordinates": [
-        -122.7792343,
-        45.5341175
-      ],
-      "displayName": "NW Engleman St & NW Mayfield Rd, Portland, OR 97229, USA",
-      "placeId": "EjhOVyBFbmdsZW1hbiBTdCAmIE5XIE1heWZpZWxkIFJkLCBQb3J0bGFuZCwgT1IgOTcyMjksIFVTQSJmImQKFAoSCaObq_8cCZVUEU6cdthSVBddEhQKEgmjm6v_HAmVVBFOnHbYUlQXXRoUChIJFWI6_RwJlVQRa5ItgXQz8iYaFAoSCT3WJfEcCZVUEQbo1uizlDKoIgoNd_QjGxUpYNG2",
-      "neighborhood": "Northwest Portland"
-    },
-    {
       "id": "stop-10",
-      "address": "NW Mayfield Rd. & NW Engleman St. (south) [N]",
+      "address": "NW Engleman St. & NW Mayfield Rd. (north) [W]",
       "time": "8:45 am",
-      "direction": "N",
-      "originalLine": "8:45 amNW MAYFIELD RD @NW ENGLEMAN ST (SOUTH) [N]126SYL-A(9)Stop Order #:",
+      "direction": "W",
+      "originalLine": "8:45 amNW ENGLEMAN ST @NW MAYFIELD RD (NORTH) [W]126SYL-A(9)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.7792343,
@@ -143,10 +143,25 @@
     },
     {
       "id": "stop-11",
+      "address": "NW Mayfield Rd. & NW Engleman St. (south) [N]",
+      "time": "8:45 am",
+      "direction": "N",
+      "originalLine": "8:45 amNW MAYFIELD RD @NW ENGLEMAN ST (SOUTH) [N]126SYL-A(10)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.7792343,
+        45.5341175
+      ],
+      "displayName": "NW Engleman St & NW Mayfield Rd, Portland, OR 97229, USA",
+      "placeId": "EjhOVyBFbmdsZW1hbiBTdCAmIE5XIE1heWZpZWxkIFJkLCBQb3J0bGFuZCwgT1IgOTcyMjksIFVTQSJmImQKFAoSCaObq_8cCZVUEU6cdthSVBddEhQKEgmjm6v_HAmVVBFOnHbYUlQXXRoUChIJFWI6_RwJlVQRa5ItgXQz8iYaFAoSCT3WJfEcCZVUEQbo1uizlDKoIgoNd_QjGxUpYNG2",
+      "neighborhood": "Northwest Portland"
+    },
+    {
+      "id": "stop-12",
       "address": "NW Fleischner St. & NW Engleman St. [SW]",
       "time": "8:47 am",
       "direction": "SW",
-      "originalLine": "8:47 amNW FLEISCHNER ST @ NW ENGLEMAN ST [SW]126SYL-A(10)Stop Order #:",
+      "originalLine": "8:47 amNW FLEISCHNER ST @ NW ENGLEMAN ST [SW]126SYL-A(11)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.7758649,
@@ -175,10 +190,10 @@
   "neighborhoods": [
     "Northwest Portland"
   ],
-  "processedAt": "2026-08-10T02:14:20.829Z",
+  "processedAt": "2026-11-16T05:27:07.929Z",
   "stats": {
-    "totalStops": 11,
-    "geocodedStops": 11,
+    "totalStops": 12,
+    "geocodedStops": 12,
     "failedStops": 0
   },
   "geometry": [

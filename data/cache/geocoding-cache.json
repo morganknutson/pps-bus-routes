@@ -181667,5 +181667,234 @@
       }
     ],
     "cachedAt": "2026-11-09T05:15:32.823Z"
+  },
+  "northeast 82nd avenue & northeast humboldt street|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.5785582,
+      45.5585996
+    ],
+    "displayName": "NE 82nd Ave & NE Humboldt St, Portland, OR 97218, USA",
+    "placeId": "EjVORSA4Mm5kIEF2ZSAmIE5FIEh1bWJvbGR0IFN0LCBQb3J0bGFuZCwgT1IgOTcyMTgsIFVTQSJmImQKFAoSCaOgK69UoZVUEXBFyF1ZBP4IEhQKEgmjoCuvVKGVVBFwRchdWQT-CBoUChIJObpUOFChlVQRBxeZuxWdUeIaFAoSCbHJGw9VoZVUEVfEYUxmuUoGIgoNzLAnGxUS_--2",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Northeast 82nd Avenue & Northeast Humboldt Street",
+        "short_name": "NE 82nd Ave & NE Humboldt St",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Sumner",
+        "short_name": "Sumner",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97218",
+        "short_name": "97218",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-11-16T05:26:53.862Z"
+  },
+  "921 sw 57th ave. w|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.73584814419364,
+      45.516482872858354
+    ],
+    "displayName": "921 SW 57th Ave, Portland, OR 97221, USA",
+    "placeId": "ChIJBWtnjXgJlVQR4sh4AKYcJqo",
+    "locationType": "ROOFTOP",
+    "addressComponents": [
+      {
+        "long_name": "921",
+        "short_name": "921",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Southwest 57th Avenue",
+        "short_name": "SW 57th Ave",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Southwest Portland",
+        "short_name": "Southwest Portland",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97221",
+        "short_name": "97221",
+        "types": [
+          "postal_code"
+        ]
+      },
+      {
+        "long_name": "1502",
+        "short_name": "1502",
+        "types": [
+          "postal_code_suffix"
+        ]
+      }
+    ],
+    "cachedAt": "2026-11-16T05:27:01.759Z"
+  },
+  "1401 sw highland rd. nw|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.72435111454567,
+      45.51288533616481
+    ],
+    "displayName": "1401 SW Highland Rd, Portland, OR 97221, USA",
+    "placeId": "ChIJF-w7hoAJlVQRNmKA3U-yk-A",
+    "locationType": "ROOFTOP",
+    "addressComponents": [
+      {
+        "long_name": "1401",
+        "short_name": "1401",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Southwest Highland Road",
+        "short_name": "SW Highland Rd",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Southwest Hills",
+        "short_name": "Southwest Hills",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97221",
+        "short_name": "97221",
+        "types": [
+          "postal_code"
+        ]
+      },
+      {
+        "long_name": "2723",
+        "short_name": "2723",
+        "types": [
+          "postal_code_suffix"
+        ]
+      }
+    ],
+    "cachedAt": "2026-11-16T05:27:02.190Z"
   }
 }

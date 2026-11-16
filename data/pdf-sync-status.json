@@ -22,8 +22,8 @@
     "errors": []
   },
   "ainsworth": {
-    "lastModifiedPdf": "2026-11-05T15:31:32.278Z",
-    "lastChecked": "2026-11-09T05:15:01.531Z",
+    "lastModifiedPdf": "2026-11-10T16:11:46.308Z",
+    "lastChecked": "2026-11-16T05:26:47.712Z",
     "status": "success",
     "errors": []
   },
@@ -34,14 +34,14 @@
     "errors": []
   },
   "west-sylvan": {
-    "lastModifiedPdf": "2026-11-05T02:26:30.935Z",
-    "lastChecked": "2026-11-09T05:15:42.812Z",
+    "lastModifiedPdf": "2026-11-10T15:53:45.120Z",
+    "lastChecked": "2026-11-16T05:27:08.432Z",
     "status": "success",
     "errors": []
   },
   "roseway-heights": {
-    "lastModifiedPdf": "2026-11-04T18:05:11.534Z",
-    "lastChecked": "2026-11-09T05:15:26.471Z",
+    "lastModifiedPdf": "2026-11-10T16:13:11.548Z",
+    "lastChecked": "2026-11-16T05:26:54.708Z",
     "status": "success",
     "errors": []
   },
@@ -58,8 +58,8 @@
     "errors": []
   },
   "mt-tabor": {
-    "lastModifiedPdf": "2026-11-06T18:37:49.064Z",
-    "lastChecked": "2026-11-09T05:15:29.266Z",
+    "lastModifiedPdf": "2026-11-09T15:51:55.333Z",
+    "lastChecked": "2026-11-16T05:27:20.198Z",
     "status": "success",
     "errors": []
   },
@@ -128,8 +128,8 @@
     "errors": []
   },
   "gray": {
-    "lastModifiedPdf": "2026-11-04T16:05:53.152Z",
-    "lastChecked": "2026-11-09T05:15:11.928Z",
+    "lastModifiedPdf": "2026-11-10T16:34:15.931Z",
+    "lastChecked": "2026-11-16T05:26:50.562Z",
     "status": "success",
     "errors": []
   },
@@ -194,8 +194,10 @@
     "lastChecked": "2026-06-07T17:28:28.969Z"
   },
   "vestal": {
-    "lastModifiedPdf": "2026-04-25T03:00:01.097Z",
-    "lastChecked": "2026-04-25T03:00:04.556Z"
+    "lastModifiedPdf": "2026-11-10T15:54:56.146Z",
+    "lastChecked": "2026-11-16T05:26:58.397Z",
+    "status": "success",
+    "errors": []
   },
   "sitton": {
     "lastModifiedPdf": "2026-10-14T14:52:48.744Z",

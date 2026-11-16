@@ -1,0 +1,396 @@
+{
+  "id": "1H50n_3KGelD7gKOezc7M6r2ccq152RXx",
+  "name": "219",
+  "direction": "Afternoon",
+  "filename": "219RWH-P_Effective_111826.pdf",
+  "fileId": "1H50n_3KGelD7gKOezc7M6r2ccq152RXx",
+  "modifiedTime": null,
+  "stops": [
+    {
+      "id": "stop-0",
+      "address": "7334 NE Siskiyou St, Portland, OR 97213, USA",
+      "time": null,
+      "direction": null,
+      "originalLine": "Anchor Name:ROSEWAY HEIGHTS GT LOAD ON ALAMEDA",
+      "isSchoolStop": true,
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5873484,
+        45.5440613
+      ],
+      "displayName": "7334 NE Siskiyou St, Portland, OR 97213, USA",
+      "schoolName": "Roseway Heights"
+    },
+    {
+      "id": "stop-1",
+      "address": "NE 82nd Ave. & NE Humboldt St. [SE]",
+      "time": "4:15 pm",
+      "direction": "SE",
+      "originalLine": "4:15 pmNE 82ND AV @ NE HUMBOLDT ST [SE]219RWH-P(2)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5785582,
+        45.5585996
+      ],
+      "displayName": "NE 82nd Ave & NE Humboldt St, Portland, OR 97218, USA",
+      "placeId": "EjVORSA4Mm5kIEF2ZSAmIE5FIEh1bWJvbGR0IFN0LCBQb3J0bGFuZCwgT1IgOTcyMTgsIFVTQSJmImQKFAoSCaOgK69UoZVUEXBFyF1ZBP4IEhQKEgmjoCuvVKGVVBFwRchdWQT-CBoUChIJObpUOFChlVQRBxeZuxWdUeIaFAoSCbHJGw9VoZVUEVfEYUxmuUoGIgoNzLAnGxUS_--2",
+      "neighborhood": "Sumner"
+    },
+    {
+      "id": "stop-2",
+      "address": "NE Killingsworth St. & NE 72nd Ave. [NE]",
+      "time": "4:16 pm",
+      "direction": "NE",
+      "originalLine": "4:16 pmNE KILLINGSWORTH ST @ NE 72ND AV [NE]219RWH-P(3)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5889046,
+        45.5626776
+      ],
+      "displayName": "NE 72nd Ave. & NE Killingsworth St, Portland, OR 97218, USA",
+      "placeId": "EjtORSA3Mm5kIEF2ZS4gJiBORSBLaWxsaW5nc3dvcnRoIFN0LCBQb3J0bGFuZCwgT1IgOTcyMTgsIFVTQSJmImQKFAoSCcm29_WuppVUEaeTMC9BZXcpEhQKEgnJtvf1rqaVVBGnkzAvQWV3KRoUChIJAT9eEjihlVQRyaUt9tEDsLsaFAoSCbmCIQ64ppVUEU1YsH3WX5Q0IgoNGFAoGxXqau62",
+      "neighborhood": "Cully"
+    },
+    {
+      "id": "stop-3",
+      "address": "5300 NE Cully Blvd. (villa De Clara Vista Apt) [SE]",
+      "time": "4:19 pm",
+      "direction": "SE",
+      "originalLine": "4:19 pm5300 NE CULLY BLVD (VILLA DE CLARA VISTA APT) [SE]219RWH-P(4)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.59433310000001,
+        45.5616608
+      ],
+      "displayName": "5300 NE Cully Blvd, Portland, OR 97218, USA",
+      "placeId": "ChIJdXpGyrGmlVQRSrPudq6k5GY",
+      "neighborhood": "Cully"
+    },
+    {
+      "id": "stop-4",
+      "address": "NE Killingsworth St. & NE 60th Ave. [NE]",
+      "time": "4:20 pm",
+      "direction": "NE",
+      "originalLine": "4:20 pmNE KILLINGSWORTH ST @ NE 60TH AV [NE]219RWH-P(5)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6008264,
+        45.5627573
+      ],
+      "displayName": "NE Killingsworth St & NE 60th Ave, Portland, OR 97218, USA",
+      "placeId": "EjpORSBLaWxsaW5nc3dvcnRoIFN0ICYgTkUgNjB0aCBBdmUsIFBvcnRsYW5kLCBPUiA5NzIxOCwgVVNBImYiZAoUChIJL1PbC7qmlVQR_NF4QTs8Fl8SFAoSCS9T2wu6ppVUEfzReEE7PBZfGhQKEgm5giEOuKaVVBFNWLB91l-UNBoUChIJPQQaaDGhlVQR5eJbZDf6AE4iCg01UygbFTiZ7LY",
+      "neighborhood": "Cully"
+    },
+    {
+      "id": "stop-5",
+      "address": "NE Killingsworth St. & NE 57th Ave. [N]",
+      "time": "4:21 pm",
+      "direction": "N",
+      "originalLine": "4:21 pmNE KILLINGSWORTH ST @ NE 57TH AV [N]219RWH-P(6)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6043985,
+        45.5627529
+      ],
+      "displayName": "NE 57th Ave & NE Killingsworth St, Portland, OR 97218, USA",
+      "placeId": "EjpORSA1N3RoIEF2ZSAmIE5FIEtpbGxpbmdzd29ydGggU3QsIFBvcnRsYW5kLCBPUiA5NzIxOCwgVVNBImYiZAoUChIJJbe6lLmmlVQRXavIt1qI4AoSFAoSCSW3upS5ppVUEV2ryLdaiOAKGhQKEgmLFt2uM6GVVBE-d9A0U1dLNBoUChIJuYIhDrimlVQRTViwfdZflDQiCg0JUygbFa8N7LY",
+      "neighborhood": "Cully"
+    },
+    {
+      "id": "stop-6",
+      "address": "NE 42nd Ave. & NE Ainsworth St. [SE]",
+      "time": "4:25 pm",
+      "direction": "SE",
+      "originalLine": "4:25 pmNE 42ND AV @ NE AINSWORTH ST [SE]219RWH-P(7)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6204593,
+        45.5675719
+      ],
+      "displayName": "NE Ainsworth St & NE 42nd Ave, Portland, OR 97211, USA",
+      "placeId": "EjZORSBBaW5zd29ydGggU3QgJiBORSA0Mm5kIEF2ZSwgUG9ydGxhbmQsIE9SIDk3MjExLCBVU0EiZiJkChQKEglXzw2X6qaVVBFHMN9CQlYUahIUChIJV88Nl-qmlVQRRzDfQkJWFGoaFAoSCQcVlaDjppVUEYwIJgQOy5jbGhQKEgmti4bn0aaVVBHoX32KtKRetSIKDUcPKRsVT5rptg",
+      "neighborhood": "Concordia"
+    }
+  ],
+  "neighborhoods": [
+    "Concordia",
+    "Cully",
+    "Sumner"
+  ],
+  "processedAt": "2026-11-16T05:26:54.206Z",
+  "stats": {
+    "totalStops": 7,
+    "geocodedStops": 7,
+    "failedStops": 0
+  },
+  "geometry": [
+    [
+      45.54378,
+      -122.5873
+    ],
+    [
+      45.5438,
+      -122.58674
+    ],
+    [
+      45.54382,
+      -122.58662
+    ],
+    [
+      45.54457,
+      -122.5866
+    ],
+    [
+      45.54456,
+      -122.58594
+    ],
+    [
+      45.54567,
+      -122.58592
+    ],
+    [
+      45.54764,
+      -122.58588
+    ],
+    [
+      45.54932,
+      -122.58585
+    ],
+    [
+      45.54956,
+      -122.58586
+    ],
+    [
+      45.54997,
+      -122.58482
+    ],
+    [
+      45.55071,
+      -122.58295
+    ],
+    [
+      45.55119,
+      -122.58174
+    ],
+    [
+      45.55224,
+      -122.57912
+    ],
+    [
+      45.55244,
+      -122.57867
+    ],
+    [
+      45.553,
+      -122.57865
+    ],
+    [
+      45.55463,
+      -122.57862
+    ],
+    [
+      45.55978,
+      -122.57854
+    ],
+    [
+      45.562,
+      -122.57851
+    ],
+    [
+      45.56245,
+      -122.57849
+    ],
+    [
+      45.56249,
+      -122.57849
+    ],
+    [
+      45.56267,
+      -122.57848
+    ],
+    [
+      45.56267,
+      -122.57907
+    ],
+    [
+      45.56267,
+      -122.57951
+    ],
+    [
+      45.56267,
+      -122.57979
+    ],
+    [
+      45.56267,
+      -122.58116
+    ],
+    [
+      45.56267,
+      -122.58525
+    ],
+    [
+      45.56267,
+      -122.58775
+    ],
+    [
+      45.56268,
+      -122.58912
+    ],
+    [
+      45.56273,
+      -122.58977
+    ],
+    [
+      45.56281,
+      -122.59032
+    ],
+    [
+      45.56293,
+      -122.59098
+    ],
+    [
+      45.56277,
+      -122.59111
+    ],
+    [
+      45.56275,
+      -122.59115
+    ],
+    [
+      45.56273,
+      -122.5912
+    ],
+    [
+      45.5627,
+      -122.59151
+    ],
+    [
+      45.56273,
+      -122.59419
+    ],
+    [
+      45.56165,
+      -122.59526
+    ],
+    [
+      45.56135,
+      -122.59556
+    ],
+    [
+      45.56135,
+      -122.59539
+    ],
+    [
+      45.56134,
+      -122.59485
+    ],
+    [
+      45.56134,
+      -122.59479
+    ],
+    [
+      45.56134,
+      -122.59434
+    ],
+    [
+      45.56166,
+      -122.59433
+    ],
+    [
+      45.56134,
+      -122.59434
+    ],
+    [
+      45.56134,
+      -122.59479
+    ],
+    [
+      45.56134,
+      -122.59485
+    ],
+    [
+      45.56135,
+      -122.59539
+    ],
+    [
+      45.56135,
+      -122.59556
+    ],
+    [
+      45.56165,
+      -122.59526
+    ],
+    [
+      45.56203,
+      -122.59487
+    ],
+    [
+      45.56221,
+      -122.59469
+    ],
+    [
+      45.56273,
+      -122.59419
+    ],
+    [
+      45.56274,
+      -122.59646
+    ],
+    [
+      45.56275,
+      -122.60026
+    ],
+    [
+      45.56276,
+      -122.60569
+    ],
+    [
+      45.56275,
+      -122.61019
+    ],
+    [
+      45.56278,
+      -122.61421
+    ],
+    [
+      45.56279,
+      -122.61692
+    ],
+    [
+      45.5628,
+      -122.61805
+    ],
+    [
+      45.5628,
+      -122.61896
+    ],
+    [
+      45.56281,
+      -122.6198
+    ],
+    [
+      45.56281,
+      -122.62042
+    ],
+    [
+      45.56312,
+      -122.62043
+    ],
+    [
+      45.56341,
+      -122.62043
+    ],
+    [
+      45.56365,
+      -122.62043
+    ],
+    [
+      45.56492,
+      -122.62044
+    ],
+    [
+      45.56757,
+      -122.62046
+    ]
+  ]
+}
