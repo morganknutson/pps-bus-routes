@@ -1,0 +1,568 @@
+{
+  "id": "16oIXD4eTg355YMG9RIEsA_f37t-a_tJw",
+  "name": "209",
+  "direction": "Afternoon",
+  "filename": "209LNT-P_Effective_120226.pdf",
+  "fileId": "16oIXD4eTg355YMG9RIEsA_f37t-a_tJw",
+  "modifiedTime": null,
+  "stops": [
+    {
+      "id": "stop-0",
+      "address": "5105 SE 97th Ave, Portland, OR 97266, USA",
+      "time": null,
+      "direction": null,
+      "originalLine": "Anchor Name:LENT GT & CAB LOADING ZONE",
+      "isSchoolStop": true,
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5642721,
+        45.4871264
+      ],
+      "displayName": "5105 SE 97th Ave, Portland, OR 97266, USA",
+      "schoolName": "Lent"
+    },
+    {
+      "id": "stop-1",
+      "address": "9330 SE Harold St. (wattles Boys & Girls Club)",
+      "time": "2:36 pm",
+      "direction": null,
+      "originalLine": "2:36 pm9330 SE HAROLD ST (WATTLES BOYS & GIRLS CLUB)209LNT-P(2)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5674637,
+        45.4825329
+      ],
+      "displayName": "9330 SE Harold St, Portland, OR 97266, USA",
+      "placeId": "ChIJGeB_ZyaglVQRuIJE67PR7no",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-2",
+      "address": "SE Steele St. & SE 92nd Ave. [SE]",
+      "time": "2:37 pm",
+      "direction": "SE",
+      "originalLine": "2:37 pmSE STEELE ST & SE 92ND AV [SE]209LNT-P(3)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.568605,
+        45.484615
+      ],
+      "displayName": "SE Steele St & SE 92nd Ave, Portland, OR 97266, USA",
+      "placeId": "EjNTRSBTdGVlbGUgU3QgJiBTRSA5Mm5kIEF2ZSwgUG9ydGxhbmQsIE9SIDk3MjY2LCBVU0EiZiJkChQKEgkn9kvAJaCVVBHFV1JR-fprsBIUChIJJ_ZLwCWglVQRxVdSUfn6a7AaFAoSCQm4wGojoJVUEQw6ZUc3pi7BGhQKEgkf17rPJqCVVBEzOGyn5T1SxiIKDcZmHBsV3oPxtg",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-3",
+      "address": "SE 92nd Ave. & SE Schiller St. [SE]",
+      "time": "2:37 pm",
+      "direction": "SE",
+      "originalLine": "2:37 pmSE 92ND AVE @ SE SCHILLER ST [SE]209LNT-P(4)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5686008,
+        45.487867
+      ],
+      "displayName": "SE Schiller St & SE 92nd Ave, Portland, OR 97266, USA",
+      "placeId": "EjVTRSBTY2hpbGxlciBTdCAmIFNFIDkybmQgQXZlLCBQb3J0bGFuZCwgT1IgOTcyNjYsIFVTQSJmImQKFAoSCTVzLOkvoJVUEbF0Pr8dwE4DEhQKEgk1cyzpL6CVVBGxdD6_HcBOAxoUChIJQTSsyD2glVQR3oN7AykFHCQaFAoSCR_Xus8moJVUETM4bKflPVLGIgoNzuUcGxUIhPG2",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-4",
+      "address": "SE 87th Ave. & SE Liebe St. [NW]",
+      "time": "2:40 pm",
+      "direction": "NW",
+      "originalLine": "2:40 pmSE 87TH AV @ SE LIEBE ST [NW]209LNT-P(5)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5733196,
+        45.4869096
+      ],
+      "displayName": "SE 87th Ave & SE Liebe St, Portland, OR 97266, USA",
+      "placeId": "EjJTRSA4N3RoIEF2ZSAmIFNFIExpZWJlIFN0LCBQb3J0bGFuZCwgT1IgOTcyNjYsIFVTQSJmImQKFAoSCUdE0isloJVUEZ8wVvxIFZu8EhQKEglHRNIrJaCVVBGfMFb8SBWbvBoUChIJ6cVbtDCglVQR7FoADR9iu2waFAoSCaMn1vI8oJVUETO1QUbpPIXCIgoNaMAcGxW0y_C2",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-5",
+      "address": "SE 88th Ave. & SE Steele St. [NW]",
+      "time": "2:42 pm",
+      "direction": "NW",
+      "originalLine": "2:42 pmSE 88TH AV & SE STEELE ST [NW]209LNT-P(6)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5723067,
+        45.4846613
+      ],
+      "displayName": "SE Steele St & SE 88th Ave, Portland, OR 97266, USA",
+      "placeId": "EjNTRSBTdGVlbGUgU3QgJiBTRSA4OHRoIEF2ZSwgUG9ydGxhbmQsIE9SIDk3MjY2LCBVU0EiZiJkChQKEgnHYBVZJKCVVBEJWfemX31USRIUChIJx2AVWSSglVQRCVn3pl99VEkaFAoSCQm4wGojoJVUEQw6ZUc3pi7BGhQKEglZChLPMKCVVBGCuOPrgr65JyIKDZVoHBsVRfPwtg",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-6",
+      "address": "SE 88th Ave. & SE Ellis St. [NW]",
+      "time": "2:43 pm",
+      "direction": "NW",
+      "originalLine": "2:43 pmSE 88TH AV @ SE ELLIS ST [NW]209LNT-P(7)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5720262,
+        45.4822836
+      ],
+      "displayName": "SE Ellis St & SE 88th Ave, Portland, OR 97266, USA",
+      "placeId": "EjJTRSBFbGxpcyBTdCAmIFNFIDg4dGggQXZlLCBQb3J0bGFuZCwgT1IgOTcyNjYsIFVTQSJmImQKFAoSCd0U7aomoJVUEYIgIdps84YLEhQKEgndFO2qJqCVVBGCICHabPOGCxoUChIJZQCaZRiglVQRIb7x3Rm_yIAaFAoSCVkKEs8woJVUEYK44-uCvrknIgoNtAscGxU6_vC2",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-7",
+      "address": "SE 92nd Ave. & SE Reedway St. [SW]",
+      "time": "2:44 pm",
+      "direction": "SW",
+      "originalLine": "2:44 pmSE 92ND AV & SE REEDWAY ST [SW]209LNT-P(8)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5686208,
+        45.4813246
+      ],
+      "displayName": "SE Reedway St & SE 92nd Ave, Portland, OR 97266, USA",
+      "placeId": "EjRTRSBSZWVkd2F5IFN0ICYgU0UgOTJuZCBBdmUsIFBvcnRsYW5kLCBPUiA5NzI2NiwgVVNBImYiZAoUChIJjZCf5yaglVQRSx59bHKi_h0SFAoSCY2Qn-cmoJVUEUsefWxyov4dGhQKEgnRQo6wGaCVVBGKEk6BbyMTURoUChIJH9e6zyaglVQRMzhsp-U9UsYiCg0-5hsbFUCD8bY",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-8",
+      "address": "SE 86th Ave. & SE Rhone St. [W]",
+      "time": "2:51 pm",
+      "direction": "W",
+      "originalLine": "2:51 pmSE 86TH AV @ SE RHONE ST [W]209LNT-P(9)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5740692,
+        45.4953219
+      ],
+      "displayName": "SE Rhone St & SE 86th Ave, Portland, OR 97266, USA",
+      "placeId": "EjJTRSBSaG9uZSBTdCAmIFNFIDg2dGggQXZlLCBQb3J0bGFuZCwgT1IgOTcyNjYsIFVTQSJmImQKFAoSCUcWYVo2oJVUESoyLzC0JikpEhQKEglHFmFaNqCVVBEqMi8wtCYpKRoUChIJN-flvUeglVQRFUyS6M53xOMaFAoSCV-RXJskoJVUEYM_yNKbU95-IgoNAwkeGxVsrvC2",
+      "neighborhood": "Lents"
+    },
+    {
+      "id": "stop-9",
+      "address": "SE 74th Ave. & SE Center St. [NW]",
+      "time": "2:55 pm",
+      "direction": "NW",
+      "originalLine": "2:55 pmSE 74TH AV @ SE CENTER ST [NW]209LNT-P(10)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.586924,
+        45.493839
+      ],
+      "displayName": "SE Center St & SE 74th Ave, Portland, OR 97206, USA",
+      "placeId": "EjNTRSBDZW50ZXIgU3QgJiBTRSA3NHRoIEF2ZSwgUG9ydGxhbmQsIE9SIDk3MjA2LCBVU0EiZiJkChQKEgkLGCZTR6CVVBEqYeqGVCrQXxIUChIJCxgmU0eglVQRKmHqhlQq0F8aFAoSCUVlUo04oJVUETy-mHISpKLCGhQKEgnvWi95F6CVVBGoWOyksW7uESIKDRbPHRsVSLjutg",
+      "neighborhood": "Foster - Powell"
+    },
+    {
+      "id": "stop-10",
+      "address": "SE Powell Blvd. & SE 71st Ave. [NE]",
+      "time": "2:57 pm",
+      "direction": "NE",
+      "originalLine": "2:57 pmSE POWELL BLVD @ SE 71ST AV [NE]209LNT-P(11)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.589921,
+        45.4974371
+      ],
+      "displayName": "SE Powell Blvd & SE 71st Ave, Portland, OR 97206, USA",
+      "placeId": "EjVTRSBQb3dlbGwgQmx2ZCAmIFNFIDcxc3QgQXZlLCBQb3J0bGFuZCwgT1IgOTcyMDYsIFVTQSJmImQKFAoSCSPqzKZGoJVUEVetXvZXHBQ5EhQKEgkj6symRqCVVBFXrV72VxwUORoUChIJ4wb5xjWglVQRynafoMT-zOIaFAoSCbkT9knmC5VUEcc6qphOV9E7IgoNo1seGxU2Q-62",
+      "neighborhood": "South Tabor"
+    }
+  ],
+  "neighborhoods": [
+    "Foster - Powell",
+    "Lents",
+    "South Tabor"
+  ],
+  "processedAt": "2026-11-23T06:27:54.067Z",
+  "stats": {
+    "totalStops": 11,
+    "geocodedStops": 11,
+    "failedStops": 0
+  },
+  "geometry": [
+    [
+      45.48713,
+      -122.56348
+    ],
+    [
+      45.48419,
+      -122.56347
+    ],
+    [
+      45.48381,
+      -122.56347
+    ],
+    [
+      45.48339,
+      -122.56347
+    ],
+    [
+      45.48303,
+      -122.56346
+    ],
+    [
+      45.48269,
+      -122.56346
+    ],
+    [
+      45.48269,
+      -122.56389
+    ],
+    [
+      45.48272,
+      -122.56434
+    ],
+    [
+      45.48274,
+      -122.56536
+    ],
+    [
+      45.48277,
+      -122.56615
+    ],
+    [
+      45.48277,
+      -122.56687
+    ],
+    [
+      45.48279,
+      -122.56713
+    ],
+    [
+      45.48278,
+      -122.56738
+    ],
+    [
+      45.4828,
+      -122.56756
+    ],
+    [
+      45.48279,
+      -122.56785
+    ],
+    [
+      45.4828,
+      -122.56833
+    ],
+    [
+      45.48281,
+      -122.56863
+    ],
+    [
+      45.48357,
+      -122.56862
+    ],
+    [
+      45.48444,
+      -122.56861
+    ],
+    [
+      45.48501,
+      -122.5686
+    ],
+    [
+      45.48556,
+      -122.56861
+    ],
+    [
+      45.48782,
+      -122.56861
+    ],
+    [
+      45.48787,
+      -122.5686
+    ],
+    [
+      45.48782,
+      -122.56861
+    ],
+    [
+      45.48626,
+      -122.5686
+    ],
+    [
+      45.48539,
+      -122.56861
+    ],
+    [
+      45.48462,
+      -122.5686
+    ],
+    [
+      45.48467,
+      -122.57116
+    ],
+    [
+      45.48466,
+      -122.57231
+    ],
+    [
+      45.48526,
+      -122.5723
+    ],
+    [
+      45.48582,
+      -122.57229
+    ],
+    [
+      45.48639,
+      -122.57229
+    ],
+    [
+      45.48657,
+      -122.57231
+    ],
+    [
+      45.48674,
+      -122.57234
+    ],
+    [
+      45.48689,
+      -122.57234
+    ],
+    [
+      45.48689,
+      -122.57254
+    ],
+    [
+      45.4869,
+      -122.573
+    ],
+    [
+      45.4869,
+      -122.57306
+    ],
+    [
+      45.48691,
+      -122.57332
+    ],
+    [
+      45.4869,
+      -122.57306
+    ],
+    [
+      45.48689,
+      -122.57254
+    ],
+    [
+      45.48689,
+      -122.57234
+    ],
+    [
+      45.48674,
+      -122.57234
+    ],
+    [
+      45.48657,
+      -122.57231
+    ],
+    [
+      45.48639,
+      -122.57229
+    ],
+    [
+      45.4861,
+      -122.57229
+    ],
+    [
+      45.48526,
+      -122.5723
+    ],
+    [
+      45.4829,
+      -122.57232
+    ],
+    [
+      45.48228,
+      -122.57231
+    ],
+    [
+      45.48228,
+      -122.57203
+    ],
+    [
+      45.48227,
+      -122.57095
+    ],
+    [
+      45.48224,
+      -122.56964
+    ],
+    [
+      45.48223,
+      -122.56863
+    ],
+    [
+      45.48182,
+      -122.56863
+    ],
+    [
+      45.48132,
+      -122.56862
+    ],
+    [
+      45.48182,
+      -122.56863
+    ],
+    [
+      45.48272,
+      -122.56863
+    ],
+    [
+      45.48444,
+      -122.56861
+    ],
+    [
+      45.48556,
+      -122.56861
+    ],
+    [
+      45.48918,
+      -122.56861
+    ],
+    [
+      45.49034,
+      -122.56859
+    ],
+    [
+      45.49137,
+      -122.56859
+    ],
+    [
+      45.49484,
+      -122.56855
+    ],
+    [
+      45.49653,
+      -122.56854
+    ],
+    [
+      45.49733,
+      -122.56854
+    ],
+    [
+      45.49743,
+      -122.56854
+    ],
+    [
+      45.49743,
+      -122.56927
+    ],
+    [
+      45.49743,
+      -122.57015
+    ],
+    [
+      45.49744,
+      -122.57182
+    ],
+    [
+      45.49744,
+      -122.573
+    ],
+    [
+      45.49744,
+      -122.5734
+    ],
+    [
+      45.49744,
+      -122.57371
+    ],
+    [
+      45.49742,
+      -122.57382
+    ],
+    [
+      45.49737,
+      -122.57391
+    ],
+    [
+      45.49738,
+      -122.57406
+    ],
+    [
+      45.49713,
+      -122.57407
+    ],
+    [
+      45.49683,
+      -122.57407
+    ],
+    [
+      45.49646,
+      -122.57407
+    ],
+    [
+      45.49532,
+      -122.57407
+    ],
+    [
+      45.49481,
+      -122.57405
+    ],
+    [
+      45.49482,
+      -122.57635
+    ],
+    [
+      45.4948,
+      -122.57925
+    ],
+    [
+      45.49481,
+      -122.58096
+    ],
+    [
+      45.49414,
+      -122.58096
+    ],
+    [
+      45.49385,
+      -122.58097
+    ],
+    [
+      45.49385,
+      -122.58128
+    ],
+    [
+      45.49384,
+      -122.58477
+    ],
+    [
+      45.49384,
+      -122.58692
+    ],
+    [
+      45.49384,
+      -122.58803
+    ],
+    [
+      45.49425,
+      -122.58804
+    ],
+    [
+      45.49708,
+      -122.58803
+    ],
+    [
+      45.49743,
+      -122.58802
+    ],
+    [
+      45.49744,
+      -122.58844
+    ],
+    [
+      45.49744,
+      -122.5893
+    ],
+    [
+      45.49744,
+      -122.58992
+    ]
+  ]
+}

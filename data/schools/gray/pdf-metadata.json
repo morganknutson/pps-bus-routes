@@ -64,18 +64,6 @@
       "md5Checksum": "a80ffba7f167316e8d2bcb8ca08d48bf",
       "localPath": "129GRY-A_Effective_102826.pdf"
     },
-    "1wGQIYXD66J0aC3g71Wt9zz6hFu0U3xVW": {
-      "filename": "128GRY-P_Effective_102826.pdf",
-      "modifiedTime": "2026-10-28T15:11:01.852Z",
-      "md5Checksum": "279acd40dc5a3602bee9acf0a90b664f",
-      "localPath": "128GRY-P_Effective_102826.pdf"
-    },
-    "1X822QbfxOu5ZUnsJUTIu4e5elinardBE": {
-      "filename": "128GRY-A_Effective_102826.pdf",
-      "modifiedTime": "2026-10-28T15:09:23.475Z",
-      "md5Checksum": "a93db87dfbc9e3fc04f03c9e81c345f6",
-      "localPath": "128GRY-A_Effective_102826.pdf"
-    },
     "1NQY-oHdVfwKIF-exVWqgNp6I6WUBDrH6": {
       "filename": "131GRY-A_Effective_110426.pdf",
       "modifiedTime": "2026-10-28T14:37:45.758Z",
@@ -88,18 +76,6 @@
       "md5Checksum": "ea17664248d680a6d158667521cdd618",
       "localPath": "131GRY-P_Effective_110426.pdf"
     },
-    "1clwMe4W5aAVBml0GkDc8QJXNHWqDC_k1": {
-      "filename": "128GRY-P_Effective_111026.pdf",
-      "modifiedTime": "2026-11-04T16:05:53.152Z",
-      "md5Checksum": "b0c4296b995fd8f4df41b25c48c4c4d7",
-      "localPath": "128GRY-P_Effective_111026.pdf"
-    },
-    "1vAKwQdnUehb6092_CE76lxlHHCubZvyU": {
-      "filename": "128GRY-A_Effective_111026.pdf",
-      "modifiedTime": "2026-11-04T16:04:58.145Z",
-      "md5Checksum": "6c08d4cb2aab9a0aa2093f8a7e777700",
-      "localPath": "128GRY-A_Effective_111026.pdf"
-    },
     "1r-hsAeWIchDUbCVTfY-wD7MRgXTHD-qc": {
       "filename": "128GRY-P_Effective_111826.pdf",
       "modifiedTime": "2026-11-10T16:34:15.931Z",
@@ -111,7 +87,13 @@
       "modifiedTime": "2026-11-10T16:33:09.619Z",
       "md5Checksum": "6a7cf394940ef2d239bad78459882a7f",
       "localPath": "128GRY-A_Effective_111826.pdf"
+    },
+    "1buXnK0RiJfWfLfm5USIe2ZoKhMpgLNTr": {
+      "filename": "128GRY-A_Effective_120226.pdf",
+      "modifiedTime": "2026-11-18T15:48:54.392Z",
+      "md5Checksum": "c04a7ed024d109d1a0d8e81e415353b8",
+      "localPath": "128GRY-A_Effective_120226.pdf"
     }
   },
-  "lastSync": "2026-11-16T05:26:50.060Z"
+  "lastSync": "2026-11-23T06:27:50.947Z"
 }

@@ -181896,5 +181896,72 @@
       }
     ],
     "cachedAt": "2026-11-16T05:27:02.190Z"
+  },
+  "southwest 52nd avenue & southwest florida street|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.7306464,
+      45.4753078
+    ],
+    "displayName": "SW Florida St & SW 52nd Ave, Portland, OR 97219, USA",
+    "placeId": "EjRTVyBGbG9yaWRhIFN0ICYgU1cgNTJuZCBBdmUsIFBvcnRsYW5kLCBPUiA5NzIxOSwgVVNBImYiZAoUChIJEeToppsLlVQRRL6W_AzBjPYSFAoSCRHk6KabC5VUEUS-lvwMwYz2GhQKEgnrEkKaCQuVVBEZ_oEBVnnE1BoUChIJ3RiGyJwLlVQRM79zD-qM54oiCg02-xobFSDK2LY",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Southwest Florida Street & Southwest 52nd Avenue",
+        "short_name": "SW Florida St & SW 52nd Ave",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Southwest Portland",
+        "short_name": "Southwest Portland",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97219",
+        "short_name": "97219",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-11-23T06:27:53.155Z"
   }
 }

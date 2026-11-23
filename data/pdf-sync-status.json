@@ -10,8 +10,8 @@
     "lastChecked": "2026-04-25T04:15:45.202Z"
   },
   "atkinson": {
-    "lastModifiedPdf": "2026-09-30T13:55:33.417Z",
-    "lastChecked": "2026-10-19T04:28:57.493Z",
+    "lastModifiedPdf": "2026-11-18T16:58:49.922Z",
+    "lastChecked": "2026-11-23T06:27:49.901Z",
     "status": "success",
     "errors": []
   },
@@ -23,7 +23,7 @@
   },
   "ainsworth": {
     "lastModifiedPdf": "2026-11-10T16:11:46.308Z",
-    "lastChecked": "2026-11-16T05:26:47.712Z",
+    "lastChecked": "2026-11-23T06:27:47.230Z",
     "status": "success",
     "errors": []
   },
@@ -34,14 +34,14 @@
     "errors": []
   },
   "west-sylvan": {
-    "lastModifiedPdf": "2026-11-10T15:53:45.120Z",
-    "lastChecked": "2026-11-16T05:27:08.432Z",
+    "lastModifiedPdf": "2026-11-21T16:19:31.192Z",
+    "lastChecked": "2026-11-23T06:28:12.444Z",
     "status": "success",
     "errors": []
   },
   "roseway-heights": {
     "lastModifiedPdf": "2026-11-10T16:13:11.548Z",
-    "lastChecked": "2026-11-16T05:26:54.708Z",
+    "lastChecked": "2026-11-23T06:27:58.324Z",
     "status": "success",
     "errors": []
   },
@@ -59,7 +59,7 @@
   },
   "mt-tabor": {
     "lastModifiedPdf": "2026-11-09T15:51:55.333Z",
-    "lastChecked": "2026-11-16T05:27:20.198Z",
+    "lastChecked": "2026-11-23T06:27:58.264Z",
     "status": "success",
     "errors": []
   },
@@ -76,8 +76,8 @@
     "errors": []
   },
   "jackson": {
-    "lastModifiedPdf": "2026-11-04T15:27:27.968Z",
-    "lastChecked": "2026-11-09T05:15:14.939Z",
+    "lastModifiedPdf": "2026-11-18T17:35:41.336Z",
+    "lastChecked": "2026-11-23T06:27:56.930Z",
     "status": "success",
     "errors": []
   },
@@ -122,14 +122,14 @@
     "errors": []
   },
   "lent": {
-    "lastModifiedPdf": "2026-10-28T21:52:36.085Z",
-    "lastChecked": "2026-11-09T05:15:15.468Z",
+    "lastModifiedPdf": "2026-11-18T17:16:33.858Z",
+    "lastChecked": "2026-11-23T06:27:57.319Z",
     "status": "success",
     "errors": []
   },
   "gray": {
-    "lastModifiedPdf": "2026-11-10T16:34:15.931Z",
-    "lastChecked": "2026-11-16T05:26:50.562Z",
+    "lastModifiedPdf": "2026-11-18T15:48:54.392Z",
+    "lastChecked": "2026-11-23T06:27:50.948Z",
     "status": "success",
     "errors": []
   },
@@ -195,7 +195,7 @@
   },
   "vestal": {
     "lastModifiedPdf": "2026-11-10T15:54:56.146Z",
-    "lastChecked": "2026-11-16T05:26:58.397Z",
+    "lastChecked": "2026-11-23T06:27:59.197Z",
     "status": "success",
     "errors": []
   },
