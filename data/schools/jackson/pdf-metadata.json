@@ -75,12 +75,6 @@
       "modifiedTime": "2026-09-09T18:54:18.039Z",
       "localPath": "244JKS-A_Effective_091626.pdf"
     },
-    "1WLQz66vBF8MdeiwiNZ9oI2EQaTdYm7tH": {
-      "filename": "135JKS-P_Effective_092326.pdf",
-      "modifiedTime": "2026-09-16T15:12:22.319Z",
-      "md5Checksum": "756cd99d5b7fe986367c410ad73c5cf3",
-      "localPath": "135JKS-P_Effective_092326.pdf"
-    },
     "18azHWOcWX0KOJf2us-6CDIi9T7ayH2gr": {
       "filename": "135JKS-A_Effective_092326.pdf",
       "modifiedTime": "2026-09-16T15:11:46.113Z",
@@ -116,24 +110,6 @@
       "modifiedTime": "2026-09-30T13:15:54.340Z",
       "md5Checksum": "36cd0f751b057c4d3ee65b7b02d4b4cd",
       "localPath": "117JKS-A_Effective_100726.pdf"
-    },
-    "1gmGlrKyZiDaqpZyyyHRFXicn1Qj3A7Ne": {
-      "filename": "134JKS-P_Effective_101426.pdf",
-      "modifiedTime": "2026-10-08T14:27:55.549Z",
-      "md5Checksum": "dcda285e90169dbfd088b74c1da0e5f8",
-      "localPath": "134JKS-P_Effective_101426.pdf"
-    },
-    "13SsRvoDPhwnRWOepoyPM0XRtJ0nkGJyZ": {
-      "filename": "134JKS-A_Effective_101426.pdf",
-      "modifiedTime": "2026-10-08T14:27:10.471Z",
-      "md5Checksum": "e42cbd13839bd915b86e5b42e641c149",
-      "localPath": "134JKS-A_Effective_101426.pdf"
-    },
-    "1OQ4uGVrvGpNkdVOci1a3mUZB_YzlSdoP": {
-      "filename": "108JKS-P_Effective_101426.pdf",
-      "modifiedTime": "2026-10-07T14:45:36.541Z",
-      "md5Checksum": "1c1d246614d48688f0e43423037ea485",
-      "localPath": "108JKS-P_Effective_101426.pdf"
     },
     "1h7chdXGM0_vuklDM_7YadahBiCkRvx21": {
       "filename": "108JKS-A_Effective_101426.pdf",
@@ -178,5 +154,5 @@
       "localPath": "134JKS-A_Effective_120226.pdf"
     }
   },
-  "lastSync": "2026-11-23T06:27:56.423Z"
+  "lastSync": "2026-12-07T06:56:29.694Z"
 }

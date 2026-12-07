@@ -11,19 +11,19 @@
   },
   "atkinson": {
     "lastModifiedPdf": "2026-11-18T16:58:49.922Z",
-    "lastChecked": "2026-11-23T06:27:49.901Z",
+    "lastChecked": "2026-12-07T06:56:16.577Z",
     "status": "success",
     "errors": []
   },
   "harrison-park": {
-    "lastModifiedPdf": "2026-10-07T16:23:38.689Z",
-    "lastChecked": "2026-10-19T04:29:19.761Z",
+    "lastModifiedPdf": "2026-12-02T19:31:32.305Z",
+    "lastChecked": "2026-12-07T06:56:31.862Z",
     "status": "success",
     "errors": []
   },
   "ainsworth": {
-    "lastModifiedPdf": "2026-11-10T16:11:46.308Z",
-    "lastChecked": "2026-11-23T06:27:47.230Z",
+    "lastModifiedPdf": "2026-12-03T15:11:23.819Z",
+    "lastChecked": "2026-12-07T06:56:23.627Z",
     "status": "success",
     "errors": []
   },
@@ -35,7 +35,7 @@
   },
   "west-sylvan": {
     "lastModifiedPdf": "2026-11-21T16:19:31.192Z",
-    "lastChecked": "2026-11-23T06:28:12.444Z",
+    "lastChecked": "2026-12-07T06:56:32.745Z",
     "status": "success",
     "errors": []
   },
@@ -64,8 +64,8 @@
     "errors": []
   },
   "dr-martin-luther-king": {
-    "lastModifiedPdf": "2026-11-04T19:23:52.251Z",
-    "lastChecked": "2026-11-09T05:15:07.529Z",
+    "lastModifiedPdf": "2026-12-02T16:05:24.437Z",
+    "lastChecked": "2026-12-07T06:56:27.997Z",
     "status": "success",
     "errors": []
   },
@@ -77,7 +77,7 @@
   },
   "jackson": {
     "lastModifiedPdf": "2026-11-18T17:35:41.336Z",
-    "lastChecked": "2026-11-23T06:27:56.930Z",
+    "lastChecked": "2026-12-07T06:56:29.694Z",
     "status": "success",
     "errors": []
   },
@@ -123,13 +123,13 @@
   },
   "lent": {
     "lastModifiedPdf": "2026-11-18T17:16:33.858Z",
-    "lastChecked": "2026-11-23T06:27:57.319Z",
+    "lastChecked": "2026-12-07T06:56:30.668Z",
     "status": "success",
     "errors": []
   },
   "gray": {
     "lastModifiedPdf": "2026-11-18T15:48:54.392Z",
-    "lastChecked": "2026-11-23T06:27:50.948Z",
+    "lastChecked": "2026-12-07T06:56:28.662Z",
     "status": "success",
     "errors": []
   },
@@ -180,8 +180,8 @@
     "errors": []
   },
   "woodmere": {
-    "lastModifiedPdf": "2026-10-28T21:04:09.135Z",
-    "lastChecked": "2026-11-09T05:15:37.440Z",
+    "lastModifiedPdf": "2026-12-02T15:41:26.614Z",
+    "lastChecked": "2026-12-07T06:56:37.358Z",
     "status": "success",
     "errors": []
   },
@@ -236,8 +236,8 @@
     "errors": []
   },
   "richmond": {
-    "lastModifiedPdf": "2026-10-22T21:04:14.983Z",
-    "lastChecked": "2026-10-26T03:50:33.988Z",
+    "lastModifiedPdf": "2026-12-03T20:38:35.693Z",
+    "lastChecked": "2026-12-07T06:56:36.301Z",
     "status": "success",
     "errors": []
   },
@@ -290,8 +290,8 @@
     "lastChecked": "2026-04-25T03:26:45.619Z"
   },
   "glencoe": {
-    "lastModifiedPdf": "2026-10-29T13:38:45.570Z",
-    "lastChecked": "2026-11-09T05:15:05.376Z",
+    "lastModifiedPdf": "2026-12-02T23:21:45.545Z",
+    "lastChecked": "2026-12-07T06:56:28.943Z",
     "status": "success",
     "errors": []
   },
@@ -324,8 +324,8 @@
     "errors": []
   },
   "clark": {
-    "lastModifiedPdf": "2026-11-04T16:29:37.194Z",
-    "lastChecked": "2026-11-09T05:15:02.291Z",
+    "lastModifiedPdf": "2026-12-02T17:18:13.343Z",
+    "lastChecked": "2026-12-07T06:56:22.771Z",
     "status": "success",
     "errors": []
   },

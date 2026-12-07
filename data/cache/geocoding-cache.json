@@ -181963,5 +181963,368 @@
       }
     ],
     "cachedAt": "2026-11-23T06:27:53.155Z"
+  },
+  "northwest 20th avenue & northwest glisan street|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.6924074,
+      45.52633850000001
+    ],
+    "displayName": "NW Glisan St & NW 20th Ave., Portland, OR 97209, USA",
+    "placeId": "EjROVyBHbGlzYW4gU3QgJiBOVyAyMHRoIEF2ZS4sIFBvcnRsYW5kLCBPUiA5NzIwOSwgVVNBImYiZAoUChIJEbicYfcJlVQRGMvsXB1Wr4ISFAoSCRG4nGH3CZVUERjL7FwdVq-CGhQKEgm76CXv-AmVVBGvxv3pYEbBLRoUChIJwR0aFPsJlVQR-RnVJQ5w4vsiCg2ZxCIbFdaf3rY",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Northwest Glisan Street & Northwest 20th Avenue",
+        "short_name": "NW Glisan St & NW 20th Ave.",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Northwest Portland",
+        "short_name": "Northwest Portland",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97209",
+        "short_name": "97209",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-07T06:56:18.275Z"
+  },
+  "2130 se 92nd ave. w|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.5676572,
+      45.5071617
+    ],
+    "displayName": "2130 SE 92nd Ave, Portland, OR 97216, USA",
+    "placeId": "ChIJ5a33frGhlVQRywyuOZsXGDA",
+    "locationType": "ROOFTOP",
+    "addressComponents": [
+      {
+        "long_name": "2130",
+        "short_name": "2130",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Southeast 92nd Avenue",
+        "short_name": "SE 92nd Ave",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Montavilla",
+        "short_name": "Montavilla",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97216",
+        "short_name": "97216",
+        "types": [
+          "postal_code"
+        ]
+      },
+      {
+        "long_name": "2027",
+        "short_name": "2027",
+        "types": [
+          "postal_code_suffix"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-07T06:56:19.568Z"
+  },
+  "2130 se 92nd ave. se|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.5676572,
+      45.5071617
+    ],
+    "displayName": "2130 SE 92nd Ave, Portland, OR 97216, USA",
+    "placeId": "ChIJ5a33frGhlVQRywyuOZsXGDA",
+    "locationType": "ROOFTOP",
+    "addressComponents": [
+      {
+        "long_name": "2130",
+        "short_name": "2130",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Southeast 92nd Avenue",
+        "short_name": "SE 92nd Ave",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Montavilla",
+        "short_name": "Montavilla",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97216",
+        "short_name": "97216",
+        "types": [
+          "postal_code"
+        ]
+      },
+      {
+        "long_name": "2027",
+        "short_name": "2027",
+        "types": [
+          "postal_code_suffix"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-07T06:56:22.138Z"
+  },
+  "northeast alberta street & northeast 55th avenue|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.6070074,
+      45.5591295
+    ],
+    "displayName": "NE 55th Ave & NE Alberta St, Portland, OR 97218, USA",
+    "placeId": "EjRORSA1NXRoIEF2ZSAmIE5FIEFsYmVydGEgU3QsIFBvcnRsYW5kLCBPUiA5NzIxOCwgVVNBImYiZAoUChIJN-OO37emlVQRocgNxSJKcT4SFAoSCTfjjt-3ppVUEaHIDcUiSnE-GhQKEgnFu44tM6GVVBGlSBBQRekIWRoUChIJZw0mDR-nlVQRtiX0o13gQI0iCg1_xScbFcan67Y",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Northeast 55th Avenue & Northeast Alberta Street",
+        "short_name": "NE 55th Ave & NE Alberta St",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Cully",
+        "short_name": "Cully",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97218",
+        "short_name": "97218",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-07T06:56:25.101Z"
+  },
+  "southeast cesar east chavez boulevard & southeast market street|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.6228291,
+      45.5108435
+    ],
+    "displayName": "SE Market St & SE César E. Chávez Blvd, Portland, OR 97214, USA",
+    "placeId": "EkFTRSBNYXJrZXQgU3QgJiBTRSBDw6lzYXIgRS4gQ2jDoXZleiBCbHZkLCBQb3J0bGFuZCwgT1IgOTcyMTQsIFVTQSJmImQKFAoSCZfQRquNoJVUEay6TuMLpXQ7EhQKEgmX0EarjaCVVBGsuk7jC6V0OxoUChIJoSIIYq6hlVQRPcTgQwIJhOYaFAoSCZHcgkLrppVUEe6SNfyRkNXpIgoNU2cgGxW9Pem2",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Southeast Market Street & Southeast César E. Chávez Boulevard",
+        "short_name": "SE Market St & SE César E. Chávez Blvd",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Richmond",
+        "short_name": "Richmond",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97214",
+        "short_name": "97214",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-07T06:56:26.200Z"
   }
 }
