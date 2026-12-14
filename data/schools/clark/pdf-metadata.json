@@ -1,19 +1,9 @@
 {
   "files": {
-    "1Y88XIRdbwvSh1GbwslN-z-qyoPDPacP6": {
-      "filename": "224CLK-P_Effective_082626.pdf",
-      "modifiedTime": "2026-08-06T13:21:22.913Z",
-      "localPath": "224CLK-P_Effective_082626.pdf"
-    },
     "1YVkulViWUMFDc1VmfM0_5GKPp8yG4AON": {
       "filename": "212CLK-P_Effective_082626.pdf",
       "modifiedTime": "2026-08-06T13:21:05.605Z",
       "localPath": "212CLK-P_Effective_082626.pdf"
-    },
-    "1aNyOYU10B8wbvesb0AuJD14C6XxGDQVq": {
-      "filename": "224CLK-A_Effective_082626.pdf",
-      "modifiedTime": "2026-08-04T16:28:35.995Z",
-      "localPath": "224CLK-A_Effective_082626.pdf"
     },
     "1UubngvQIhqCqhl-3UI8Z_ElqGCWiGs-r": {
       "filename": "276CLK-P_Effective_090226.pdf",
@@ -30,18 +20,6 @@
       "modifiedTime": "2026-09-02T16:20:29.324Z",
       "localPath": "212CLK-A_Effective_090926.pdf"
     },
-    "1WoHFUBJdpLQ1ErxiYI6mxj_KGAK_czF0": {
-      "filename": "224CLK-P_Effective_111026.pdf",
-      "modifiedTime": "2026-11-04T16:29:37.194Z",
-      "md5Checksum": "ad8c49480071edd014166544a8016219",
-      "localPath": "224CLK-P_Effective_111026.pdf"
-    },
-    "1A3duCHrXSdwPsmVk_8CFwvj_8PuyIeSt": {
-      "filename": "224CLK-A_Effective_111026.pdf",
-      "modifiedTime": "2026-11-04T16:28:56.394Z",
-      "md5Checksum": "47b41c62d6bf315c2e67f84c1a97751f",
-      "localPath": "224CLK-A_Effective_111026.pdf"
-    },
     "1vf2Z5q3om6ZSUPGNeWfzFzvOjveycz-g": {
       "filename": "224CLK-P_Effective_120926.pdf",
       "modifiedTime": "2026-12-02T17:18:13.343Z",
@@ -53,7 +31,19 @@
       "modifiedTime": "2026-12-02T17:17:36.052Z",
       "md5Checksum": "226fc1183aefe0168d55715e8a3246a0",
       "localPath": "224CLK-A_Effective_120926.pdf"
+    },
+    "1Ds6JHmeutZso4J6NIsCzQgtjTp4_9aNs": {
+      "filename": "212CLK-P_Effective_121626.pdf",
+      "modifiedTime": "2026-12-09T16:01:58.645Z",
+      "md5Checksum": "aa4cdaa9377c10df379b6d00560a730f",
+      "localPath": "212CLK-P_Effective_121626.pdf"
+    },
+    "11EuuCXjDa3G-TAFqs7r910QGwj7_ymWq": {
+      "filename": "212CLK-A_Effective_121626.pdf",
+      "modifiedTime": "2026-12-09T16:01:22.673Z",
+      "md5Checksum": "dab38234a913025a8cd245d4eb6f5148",
+      "localPath": "212CLK-A_Effective_121626.pdf"
     }
   },
-  "lastSync": "2026-12-07T06:56:22.269Z"
+  "lastSync": "2026-12-14T13:03:01.530Z"
 }

@@ -7,11 +7,11 @@
   "modifiedTime": null,
   "stops": [
     {
-      "id": "stop-1",
+      "id": "stop-2",
       "address": "SW Taylors Ferry Rd. & SW Taylors Ferry Ct. [S]",
-      "time": "6:48 am",
+      "time": "6:31 am",
       "direction": "S",
-      "originalLine": "6:48 amSW TAYLORS FERRY RD @ SW TAYLORS FERRY CT [S]257RCH-A(1)Stop Order #:",
+      "originalLine": "6:31 amSW TAYLORS FERRY RD @ SW TAYLORS FERRY CT [S]257RCH-A(1)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.6924647,
@@ -22,11 +22,11 @@
       "neighborhood": "Markham"
     },
     {
-      "id": "stop-2",
+      "id": "stop-3",
       "address": "SW Capitol Hwy & SW Custer St. [SE]",
-      "time": "6:54 am",
+      "time": "6:37 am",
       "direction": "SE",
-      "originalLine": "6:54 amSW CAPITOL HWY @ SW CUSTER ST [SE]257RCH-A(2)Stop Order #:",
+      "originalLine": "6:37 amSW CAPITOL HWY @ SW CUSTER ST [SE]257RCH-A(2)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.7078566,
@@ -37,11 +37,11 @@
       "neighborhood": "Southwest Portland"
     },
     {
-      "id": "stop-3",
+      "id": "stop-4",
       "address": "SW 30th Ave. & SW Vermont St. [SE]",
-      "time": "6:56 am",
+      "time": "6:39 am",
       "direction": "SE",
-      "originalLine": "6:56 amSW 30TH AV @ SW VERMONT ST [SE]257RCH-A(3)Stop Order #:",
+      "originalLine": "6:39 amSW 30TH AV @ SW VERMONT ST [SE]257RCH-A(3)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.7077323,
@@ -52,11 +52,11 @@
       "neighborhood": "Southwest Portland"
     },
     {
-      "id": "stop-4",
+      "id": "stop-5",
       "address": "SW Cameron Rd. & 52nd Ave. [N]",
-      "time": "7:01 am",
+      "time": "6:44 am",
       "direction": "N",
-      "originalLine": "7:01 amSW CAMERON RD & 52ND AV [N]257RCH-A(4)Stop Order #:",
+      "originalLine": "6:44 amSW CAMERON RD & 52ND AV [N]257RCH-A(4)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.7302767,
@@ -67,11 +67,11 @@
       "neighborhood": "Hayhurst"
     },
     {
-      "id": "stop-5",
-      "address": "SW Hooker St. & SW 2nd Ave. [SW]",
-      "time": "7:15 am",
-      "direction": "SW",
-      "originalLine": "7:15 amSW HOOKER ST @ SW 2ND AV [SW]257RCH-A(5)Stop Order #:",
+      "id": "stop-6",
+      "address": "SW Hooker St. & SW 2nd Ave. [NE]",
+      "time": "7:02 am",
+      "direction": "NE",
+      "originalLine": "7:02 amSW HOOKER ST @ SW 2ND AV [NE]257RCH-A(5)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.6797858,
@@ -82,11 +82,11 @@
       "neighborhood": "Southwest Portland"
     },
     {
-      "id": "stop-6",
+      "id": "stop-7",
       "address": "2033 NW Glisan St. [N]",
-      "time": "7:24 am",
+      "time": "7:10 am",
       "direction": "N",
-      "originalLine": "7:24 am2033 NW Glisan St [N]257RCH-A(6)Stop Order #:",
+      "originalLine": "7:10 am2033 NW Glisan St [N]257RCH-A(6)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.69320893651447,
@@ -97,11 +97,11 @@
       "neighborhood": "Northwest Portland"
     },
     {
-      "id": "stop-7",
+      "id": "stop-8",
       "address": "2421 SE Orange St. (abernethy School) [SE]",
-      "time": "7:36 am",
+      "time": "7:32 am",
       "direction": "SE",
-      "originalLine": "7:36 am2421 SE ORANGE ST (ABERNETHY SCHOOL) [SE]257RCH-A(7)Stop Order #:",
+      "originalLine": "7:32 am2421 SE ORANGE ST (ABERNETHY SCHOOL) [SE]257RCH-A(7)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.65114760898362,
@@ -112,11 +112,11 @@
       "neighborhood": "Ladd's Addition"
     },
     {
-      "id": "stop-8",
+      "id": "stop-9",
       "address": "SE Hawthorne Blvd. & SE 22nd Ave. [SW]",
-      "time": "7:40 am",
+      "time": "7:36 am",
       "direction": "SW",
-      "originalLine": "7:40 amSE HAWTHORNE BLVD @ SE 22ND AV [SW]257RCH-A(8)Stop Order #:",
+      "originalLine": "7:36 amSE HAWTHORNE BLVD @ SE 22ND AV [SW]257RCH-A(8)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.6435591,
@@ -127,11 +127,11 @@
       "neighborhood": "Southeast Portland"
     },
     {
-      "id": "stop-9",
+      "id": "stop-10",
       "address": "SE Belmont St. & SE 33rd Ave. [SW]",
-      "time": "7:44 am",
+      "time": "7:40 am",
       "direction": "SW",
-      "originalLine": "7:44 amSE BELMONT ST @ SE 33RD AV [SW]257RCH-A(9)Stop Order #:",
+      "originalLine": "7:40 amSE BELMONT ST @ SE 33RD AV [SW]257RCH-A(9)Stop Order #:",
       "skipGeocoding": false,
       "coordinates": [
         -122.6309667,
@@ -166,7 +166,7 @@
     "Southwest Portland",
     "Sunnyside"
   ],
-  "processedAt": "2026-12-07T06:56:35.798Z",
+  "processedAt": "2026-12-14T13:02:48.311Z",
   "stats": {
     "totalStops": 10,
     "geocodedStops": 10,

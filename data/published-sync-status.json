@@ -1,16 +1,16 @@
 {
-  "lastRun": "2026-12-07T06:55:38.410Z",
+  "lastRun": "2026-12-14T13:01:57.511Z",
   "lastRunStatus": "success",
-  "lastRunDuration": "1m 0s",
+  "lastRunDuration": "1m 12s",
   "lastRunResults": {
-    "startTime": "2026-12-07T06:55:38.410Z",
-    "endTime": "2026-12-07T06:56:38.493Z",
-    "duration": "1m 0s",
+    "startTime": "2026-12-14T13:01:57.511Z",
+    "endTime": "2026-12-14T13:03:09.618Z",
+    "duration": "1m 12s",
     "totalSchools": 68,
     "schoolsChecked": 68,
-    "schoolsWithUpdates": 12,
-    "pdfsDownloaded": 14,
-    "routesProcessed": 14,
+    "schoolsWithUpdates": 13,
+    "pdfsDownloaded": 18,
+    "routesProcessed": 18,
     "errorCount": 0,
     "errors": [],
     "phases": {
@@ -20,23 +20,23 @@
         "queued": 68,
         "completed": 68,
         "failed": 0,
-        "duration": "36s"
+        "duration": "38s"
       },
       "pdfFetch": {
         "status": "completed",
-        "downloaded": 14,
-        "queued": 12,
-        "completed": 12,
+        "downloaded": 18,
+        "queued": 13,
+        "completed": 13,
         "failed": 0,
-        "duration": "24s"
+        "duration": "34s"
       },
       "processing": {
         "status": "completed",
-        "processed": 14,
+        "processed": 18,
         "queued": 0,
         "completed": 0,
         "failed": 0,
-        "duration": "24s"
+        "duration": "34s"
       },
       "publish": {
         "status": "completed",

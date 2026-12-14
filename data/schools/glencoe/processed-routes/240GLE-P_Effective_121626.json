@@ -1,0 +1,477 @@
+{
+  "id": "1Bq53geBI1OuBmGHQgpbsUIIEb-s_ZlFP",
+  "name": "240",
+  "direction": "Afternoon",
+  "filename": "240GLE-P_Effective_121626.pdf",
+  "fileId": "1Bq53geBI1OuBmGHQgpbsUIIEb-s_ZlFP",
+  "modifiedTime": null,
+  "stops": [
+    {
+      "id": "stop-0",
+      "address": "825 SE 51st Ave, Portland, OR 97215, USA",
+      "time": null,
+      "direction": null,
+      "originalLine": "Anchor Name:GLENCOE GT & ST & CAB LOADING ZONE",
+      "isSchoolStop": true,
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6118471,
+        45.517248
+      ],
+      "displayName": "825 SE 51st Ave, Portland, OR 97215, USA",
+      "schoolName": "Glencoe"
+    },
+    {
+      "id": "stop-1",
+      "address": "SE 42nd Ave. & SE Caruthers St. [NW]",
+      "time": "2:40 pm",
+      "direction": "NW",
+      "originalLine": "2:40 pmSE 42ND AV @ SE CARUTHERS ST [NW]240GLE-P(2)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6190688,
+        45.5054897
+      ],
+      "displayName": "SE Caruthers St & SE 42nd Ave, Portland, OR 97214, USA",
+      "placeId": "EjZTRSBDYXJ1dGhlcnMgU3QgJiBTRSA0Mm5kIEF2ZSwgUG9ydGxhbmQsIE9SIDk3MjE0LCBVU0EiZiJkChQKEgmZD5UiiqCVVBGd9UQUa1RkSBIUChIJmQ-VIoqglVQRnfVEFGtUZEgaFAoSCU-H4lSxoZVUEbuLFpCKjT9CGhQKEgnJ0kgAoQqVVBG_69fN9-UASyIKDTGWHxsVoNDptg",
+      "neighborhood": "Richmond"
+    },
+    {
+      "id": "stop-2",
+      "address": "SE Cesar E Chavez Blvd. & SE Market St. [E]",
+      "time": "2:43 pm",
+      "direction": "E",
+      "originalLine": "2:43 pmSE CESAR E CHAVEZ BLVD @ SE MARKET ST [E]240GLE-P(3)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6228291,
+        45.5108435
+      ],
+      "displayName": "SE Market St & SE César E. Chávez Blvd, Portland, OR 97214, USA",
+      "placeId": "EkFTRSBNYXJrZXQgU3QgJiBTRSBDw6lzYXIgRS4gQ2jDoXZleiBCbHZkLCBQb3J0bGFuZCwgT1IgOTcyMTQsIFVTQSJmImQKFAoSCZfQRquNoJVUEay6TuMLpXQ7EhQKEgmX0EarjaCVVBGsuk7jC6V0OxoUChIJoSIIYq6hlVQRPcTgQwIJhOYaFAoSCZHcgkLrppVUEe6SNfyRkNXpIgoNU2cgGxW9Pem2",
+      "neighborhood": "Richmond"
+    },
+    {
+      "id": "stop-3",
+      "address": "SE Thorburn St. & SE 72nd Ave. [W]",
+      "time": "2:52 pm",
+      "direction": "W",
+      "originalLine": "2:52 pmSE THORBURN ST @ SE 72ND AV [W]240GLE-P(4)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5889685,
+        45.5207902
+      ],
+      "displayName": "SE Thorburn St & SE 72nd Ave, Portland, OR 97215, USA",
+      "placeId": "EjVTRSBUaG9yYnVybiBTdCAmIFNFIDcybmQgQXZlLCBQb3J0bGFuZCwgT1IgOTcyMTUsIFVTQSJmImQKFAoSCY9nqrEDoZVUETD1gEoLPZUdEhQKEgmPZ6qxA6GVVBEw9YBKCz2VHRoUChIJF2LVjgKhlVQRKIOy6TDoJSkaFAoSCRmf2PUZoJVUESWUjYL00jirIgoN3ushGxVraO62",
+      "neighborhood": "Southeast Portland"
+    },
+    {
+      "id": "stop-4",
+      "address": "SE 71st Ave. & SE Morrison St. [E]",
+      "time": "2:55 pm",
+      "direction": "E",
+      "originalLine": "2:55 pmSE 71ST AV @ SE MORRISON ST [E]240GLE-P(5)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.5897359,
+        45.51744619999999
+      ],
+      "displayName": "SE Morrison St & SE 71st Ave, Portland, OR 97215, USA",
+      "placeId": "EjVTRSBNb3JyaXNvbiBTdCAmIFNFIDcxc3QgQXZlLCBQb3J0bGFuZCwgT1IgOTcyMTUsIFVTQSJmImQKFAoSCbevgOABoZVUEU7NQX3-VEV2EhQKEgm3r4DgAaGVVBFOzUF9_lRFdhoUChIJL5AE4KmhlVQRCtH21GG6w-caFAoSCbkT9knmC5VUEcc6qphOV9E7IgoNPmkhGxVxSu62",
+      "neighborhood": "Southeast Portland"
+    }
+  ],
+  "neighborhoods": [
+    "Richmond",
+    "Southeast Portland"
+  ],
+  "processedAt": "2026-12-14T13:03:03.536Z",
+  "stats": {
+    "totalStops": 5,
+    "geocodedStops": 5,
+    "failedStops": 0
+  },
+  "geometry": [
+    [
+      45.51714,
+      -122.61258
+    ],
+    [
+      45.51619,
+      -122.61258
+    ],
+    [
+      45.5153,
+      -122.61257
+    ],
+    [
+      45.51446,
+      -122.61251
+    ],
+    [
+      45.51285,
+      -122.61243
+    ],
+    [
+      45.51209,
+      -122.61238
+    ],
+    [
+      45.51203,
+      -122.61238
+    ],
+    [
+      45.51202,
+      -122.61198
+    ],
+    [
+      45.51201,
+      -122.61191
+    ],
+    [
+      45.51198,
+      -122.61182
+    ],
+    [
+      45.51189,
+      -122.61171
+    ],
+    [
+      45.51179,
+      -122.61163
+    ],
+    [
+      45.5117,
+      -122.61159
+    ],
+    [
+      45.51159,
+      -122.61157
+    ],
+    [
+      45.51039,
+      -122.61148
+    ],
+    [
+      45.50803,
+      -122.61131
+    ],
+    [
+      45.50557,
+      -122.61122
+    ],
+    [
+      45.50531,
+      -122.61111
+    ],
+    [
+      45.50531,
+      -122.61292
+    ],
+    [
+      45.50529,
+      -122.61519
+    ],
+    [
+      45.50527,
+      -122.61823
+    ],
+    [
+      45.50524,
+      -122.61858
+    ],
+    [
+      45.50521,
+      -122.61874
+    ],
+    [
+      45.50517,
+      -122.61882
+    ],
+    [
+      45.50515,
+      -122.61886
+    ],
+    [
+      45.50518,
+      -122.61894
+    ],
+    [
+      45.5053,
+      -122.61905
+    ],
+    [
+      45.50535,
+      -122.61907
+    ],
+    [
+      45.50544,
+      -122.61908
+    ],
+    [
+      45.50549,
+      -122.61907
+    ],
+    [
+      45.50549,
+      -122.61918
+    ],
+    [
+      45.50549,
+      -122.62034
+    ],
+    [
+      45.50549,
+      -122.62213
+    ],
+    [
+      45.50549,
+      -122.62267
+    ],
+    [
+      45.50618,
+      -122.62269
+    ],
+    [
+      45.50806,
+      -122.62275
+    ],
+    [
+      45.51149,
+      -122.62285
+    ],
+    [
+      45.51236,
+      -122.62288
+    ],
+    [
+      45.513,
+      -122.62294
+    ],
+    [
+      45.51397,
+      -122.62295
+    ],
+    [
+      45.51609,
+      -122.62296
+    ],
+    [
+      45.51913,
+      -122.62306
+    ],
+    [
+      45.51931,
+      -122.62307
+    ],
+    [
+      45.51931,
+      -122.62247
+    ],
+    [
+      45.51931,
+      -122.62178
+    ],
+    [
+      45.51928,
+      -122.61955
+    ],
+    [
+      45.51928,
+      -122.61462
+    ],
+    [
+      45.51928,
+      -122.60939
+    ],
+    [
+      45.51927,
+      -122.6059
+    ],
+    [
+      45.51927,
+      -122.60418
+    ],
+    [
+      45.51927,
+      -122.60238
+    ],
+    [
+      45.51926,
+      -122.60121
+    ],
+    [
+      45.51928,
+      -122.60036
+    ],
+    [
+      45.5193,
+      -122.59877
+    ],
+    [
+      45.51939,
+      -122.59836
+    ],
+    [
+      45.51954,
+      -122.59804
+    ],
+    [
+      45.51963,
+      -122.59792
+    ],
+    [
+      45.52013,
+      -122.59746
+    ],
+    [
+      45.52033,
+      -122.59729
+    ],
+    [
+      45.52052,
+      -122.59719
+    ],
+    [
+      45.52078,
+      -122.59711
+    ],
+    [
+      45.5209,
+      -122.59703
+    ],
+    [
+      45.52108,
+      -122.5968
+    ],
+    [
+      45.52125,
+      -122.59641
+    ],
+    [
+      45.52136,
+      -122.59618
+    ],
+    [
+      45.52149,
+      -122.59599
+    ],
+    [
+      45.52155,
+      -122.59591
+    ],
+    [
+      45.5219,
+      -122.5955
+    ],
+    [
+      45.52198,
+      -122.59535
+    ],
+    [
+      45.52214,
+      -122.59498
+    ],
+    [
+      45.52223,
+      -122.59473
+    ],
+    [
+      45.52224,
+      -122.59463
+    ],
+    [
+      45.52225,
+      -122.59424
+    ],
+    [
+      45.52222,
+      -122.5939
+    ],
+    [
+      45.52211,
+      -122.59226
+    ],
+    [
+      45.52204,
+      -122.59197
+    ],
+    [
+      45.52199,
+      -122.59178
+    ],
+    [
+      45.52203,
+      -122.59165
+    ],
+    [
+      45.52193,
+      -122.59143
+    ],
+    [
+      45.52178,
+      -122.59109
+    ],
+    [
+      45.5215,
+      -122.59046
+    ],
+    [
+      45.52079,
+      -122.58897
+    ],
+    [
+      45.52035,
+      -122.5881
+    ],
+    [
+      45.52031,
+      -122.58819
+    ],
+    [
+      45.52029,
+      -122.58833
+    ],
+    [
+      45.52028,
+      -122.58858
+    ],
+    [
+      45.52026,
+      -122.58863
+    ],
+    [
+      45.52023,
+      -122.58865
+    ],
+    [
+      45.52016,
+      -122.58867
+    ],
+    [
+      45.51994,
+      -122.5886
+    ],
+    [
+      45.51975,
+      -122.58859
+    ],
+    [
+      45.51941,
+      -122.5886
+    ],
+    [
+      45.51921,
+      -122.58859
+    ],
+    [
+      45.51922,
+      -122.5897
+    ],
+    [
+      45.51745,
+      -122.58974
+    ]
+  ]
+}

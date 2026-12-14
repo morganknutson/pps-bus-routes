@@ -17,13 +17,13 @@
   },
   "harrison-park": {
     "lastModifiedPdf": "2026-12-02T19:31:32.305Z",
-    "lastChecked": "2026-12-07T06:56:31.862Z",
+    "lastChecked": "2026-12-14T13:03:02.759Z",
     "status": "success",
     "errors": []
   },
   "ainsworth": {
     "lastModifiedPdf": "2026-12-03T15:11:23.819Z",
-    "lastChecked": "2026-12-07T06:56:23.627Z",
+    "lastChecked": "2026-12-14T13:02:54.675Z",
     "status": "success",
     "errors": []
   },
@@ -34,8 +34,8 @@
     "errors": []
   },
   "west-sylvan": {
-    "lastModifiedPdf": "2026-11-21T16:19:31.192Z",
-    "lastChecked": "2026-12-07T06:56:32.745Z",
+    "lastModifiedPdf": "2026-12-09T15:30:19.961Z",
+    "lastChecked": "2026-12-14T13:02:54.750Z",
     "status": "success",
     "errors": []
   },
@@ -58,14 +58,14 @@
     "errors": []
   },
   "mt-tabor": {
-    "lastModifiedPdf": "2026-11-09T15:51:55.333Z",
-    "lastChecked": "2026-11-23T06:27:58.264Z",
+    "lastModifiedPdf": "2026-12-09T16:55:06.267Z",
+    "lastChecked": "2026-12-14T13:02:42.529Z",
     "status": "success",
     "errors": []
   },
   "dr-martin-luther-king": {
     "lastModifiedPdf": "2026-12-02T16:05:24.437Z",
-    "lastChecked": "2026-12-07T06:56:27.997Z",
+    "lastChecked": "2026-12-14T13:03:00.759Z",
     "status": "success",
     "errors": []
   },
@@ -76,8 +76,8 @@
     "errors": []
   },
   "jackson": {
-    "lastModifiedPdf": "2026-11-18T17:35:41.336Z",
-    "lastChecked": "2026-12-07T06:56:29.694Z",
+    "lastModifiedPdf": "2026-12-09T15:46:06.004Z",
+    "lastChecked": "2026-12-14T13:03:08.982Z",
     "status": "success",
     "errors": []
   },
@@ -92,8 +92,8 @@
     "lastChecked": "2026-06-07T17:28:25.789Z"
   },
   "skyline": {
-    "lastModifiedPdf": "2026-11-04T18:03:44.158Z",
-    "lastChecked": "2026-11-09T05:15:36.518Z",
+    "lastModifiedPdf": "2026-12-10T17:17:23.913Z",
+    "lastChecked": "2026-12-14T13:02:51.357Z",
     "status": "success",
     "errors": []
   },
@@ -104,8 +104,8 @@
     "errors": []
   },
   "lincoln": {
-    "lastModifiedPdf": "2026-11-04T17:28:28.220Z",
-    "lastChecked": "2026-11-09T05:15:18.003Z",
+    "lastModifiedPdf": "2026-12-10T16:57:07.534Z",
+    "lastChecked": "2026-12-14T13:02:43.609Z",
     "status": "success",
     "errors": []
   },
@@ -181,7 +181,7 @@
   },
   "woodmere": {
     "lastModifiedPdf": "2026-12-02T15:41:26.614Z",
-    "lastChecked": "2026-12-07T06:56:37.358Z",
+    "lastChecked": "2026-12-14T13:02:52.736Z",
     "status": "success",
     "errors": []
   },
@@ -236,8 +236,8 @@
     "errors": []
   },
   "richmond": {
-    "lastModifiedPdf": "2026-12-03T20:38:35.693Z",
-    "lastChecked": "2026-12-07T06:56:36.301Z",
+    "lastModifiedPdf": "2026-12-08T17:14:04.060Z",
+    "lastChecked": "2026-12-14T13:02:48.817Z",
     "status": "success",
     "errors": []
   },
@@ -290,8 +290,8 @@
     "lastChecked": "2026-04-25T03:26:45.619Z"
   },
   "glencoe": {
-    "lastModifiedPdf": "2026-12-02T23:21:45.545Z",
-    "lastChecked": "2026-12-07T06:56:28.943Z",
+    "lastModifiedPdf": "2026-12-09T16:32:49.233Z",
+    "lastChecked": "2026-12-14T13:03:06.009Z",
     "status": "success",
     "errors": []
   },
@@ -324,8 +324,8 @@
     "errors": []
   },
   "clark": {
-    "lastModifiedPdf": "2026-12-02T17:18:13.343Z",
-    "lastChecked": "2026-12-07T06:56:22.771Z",
+    "lastModifiedPdf": "2026-12-09T16:01:58.645Z",
+    "lastChecked": "2026-12-14T13:03:01.531Z",
     "status": "success",
     "errors": []
   },
@@ -360,8 +360,10 @@
     "errors": []
   },
   "beaumont": {
-    "lastModifiedPdf": "2026-04-25T03:41:43.882Z",
-    "lastChecked": "2026-04-25T03:41:52.935Z"
+    "lastModifiedPdf": "2026-12-09T16:04:55.216Z",
+    "lastChecked": "2026-12-14T13:02:59.892Z",
+    "status": "success",
+    "errors": []
   },
   "beach": {
     "lastModifiedPdf": "2026-10-07T20:18:04.903Z",

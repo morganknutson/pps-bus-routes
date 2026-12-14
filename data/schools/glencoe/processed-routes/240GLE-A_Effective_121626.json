@@ -1,0 +1,158 @@
+{
+  "id": "1lCgRjp0xj-q6ZQXPmeszCtJTAeisfUOI",
+  "name": "240",
+  "direction": "Morning",
+  "filename": "240GLE-A_Effective_121626.pdf",
+  "fileId": "1lCgRjp0xj-q6ZQXPmeszCtJTAeisfUOI",
+  "modifiedTime": null,
+  "stops": [
+    {
+      "id": "stop-1",
+      "address": "SE 42nd Ave. & SE Caruthers St. [NW]",
+      "time": "7:41 am",
+      "direction": "NW",
+      "originalLine": "7:41 amSE 42ND AV @ SE CARUTHERS ST [NW]240GLE-A(1)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6190688,
+        45.5054897
+      ],
+      "displayName": "SE Caruthers St & SE 42nd Ave, Portland, OR 97214, USA",
+      "placeId": "EjZTRSBDYXJ1dGhlcnMgU3QgJiBTRSA0Mm5kIEF2ZSwgUG9ydGxhbmQsIE9SIDk3MjE0LCBVU0EiZiJkChQKEgmZD5UiiqCVVBGd9UQUa1RkSBIUChIJmQ-VIoqglVQRnfVEFGtUZEgaFAoSCU-H4lSxoZVUEbuLFpCKjT9CGhQKEgnJ0kgAoQqVVBG_69fN9-UASyIKDTGWHxsVoNDptg",
+      "neighborhood": "Richmond"
+    },
+    {
+      "id": "stop-2",
+      "address": "SE Cesar E Chavez Blvd. & SE Market St. [E]",
+      "time": "7:44 am",
+      "direction": "E",
+      "originalLine": "7:44 amSE CESAR E CHAVEZ BLVD @ SE MARKET ST [E]240GLE-A(2)Stop Order #:",
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6228291,
+        45.5108435
+      ],
+      "displayName": "SE Market St & SE César E. Chávez Blvd, Portland, OR 97214, USA",
+      "placeId": "EkFTRSBNYXJrZXQgU3QgJiBTRSBDw6lzYXIgRS4gQ2jDoXZleiBCbHZkLCBQb3J0bGFuZCwgT1IgOTcyMTQsIFVTQSJmImQKFAoSCZfQRquNoJVUEay6TuMLpXQ7EhQKEgmX0EarjaCVVBGsuk7jC6V0OxoUChIJoSIIYq6hlVQRPcTgQwIJhOYaFAoSCZHcgkLrppVUEe6SNfyRkNXpIgoNU2cgGxW9Pem2",
+      "neighborhood": "Richmond"
+    },
+    {
+      "id": "stop-0",
+      "address": "825 SE 51st Ave, Portland, OR 97215, USA",
+      "time": null,
+      "direction": null,
+      "originalLine": "Anchor Name:GLENCOE GT & ST & CAB LOADING ZONE",
+      "isSchoolStop": true,
+      "skipGeocoding": false,
+      "coordinates": [
+        -122.6118471,
+        45.517248
+      ],
+      "displayName": "825 SE 51st Ave, Portland, OR 97215, USA",
+      "schoolName": "Glencoe"
+    }
+  ],
+  "neighborhoods": [
+    "Richmond"
+  ],
+  "processedAt": "2026-12-14T13:03:05.504Z",
+  "stats": {
+    "totalStops": 3,
+    "geocodedStops": 3,
+    "failedStops": 0
+  },
+  "geometry": [
+    [
+      45.50549,
+      -122.61907
+    ],
+    [
+      45.50549,
+      -122.6215
+    ],
+    [
+      45.50549,
+      -122.6224
+    ],
+    [
+      45.50549,
+      -122.62267
+    ],
+    [
+      45.50585,
+      -122.62268
+    ],
+    [
+      45.50686,
+      -122.62271
+    ],
+    [
+      45.50764,
+      -122.62274
+    ],
+    [
+      45.50935,
+      -122.62279
+    ],
+    [
+      45.51166,
+      -122.62285
+    ],
+    [
+      45.51229,
+      -122.62287
+    ],
+    [
+      45.51287,
+      -122.62294
+    ],
+    [
+      45.51359,
+      -122.62295
+    ],
+    [
+      45.51502,
+      -122.62296
+    ],
+    [
+      45.51653,
+      -122.62297
+    ],
+    [
+      45.51657,
+      -122.62264
+    ],
+    [
+      45.51657,
+      -122.62175
+    ],
+    [
+      45.51657,
+      -122.6175
+    ],
+    [
+      45.51657,
+      -122.61464
+    ],
+    [
+      45.51656,
+      -122.61352
+    ],
+    [
+      45.51656,
+      -122.61288
+    ],
+    [
+      45.51656,
+      -122.61258
+    ],
+    [
+      45.51674,
+      -122.61258
+    ],
+    [
+      45.51714,
+      -122.61258
+    ]
+  ]
+}

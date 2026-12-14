@@ -182326,5 +182326,206 @@
       }
     ],
     "cachedAt": "2026-12-07T06:56:26.200Z"
+  },
+  "north alberta street & north denver avenue|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.6874498,
+      45.5590973
+    ],
+    "displayName": "N Alberta St & N Denver Ave, Portland, OR 97217, USA",
+    "placeId": "EjROIEFsYmVydGEgU3QgJiBOIERlbnZlciBBdmUsIFBvcnRsYW5kLCBPUiA5NzIxNywgVVNBImYiZAoUChIJ-92Rz3OnlVQR7E1d0SDzypASFAoSCfvdkc9zp5VUEexNXdEg88qQGhQKEgmtnFlNDaeVVBHmjYKPm9Dd3hoUChIJdwnZG6WnlVQR3iiyQJjsWyoiCg09xCcbFX5h37Y",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "North Alberta Street & North Denver Avenue",
+        "short_name": "N Alberta St & N Denver Ave",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Overlook",
+        "short_name": "Overlook",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97217",
+        "short_name": "97217",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-14T13:02:39.389Z"
+  },
+  "southwest highland parkway & southwest upland drive|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.7274044,
+      45.5109856
+    ],
+    "displayName": "SW Highland Pkwy & SW Upland Dr, Portland, OR 97221, USA",
+    "placeId": "EjhTVyBIaWdobGFuZCBQa3d5ICYgU1cgVXBsYW5kIERyLCBQb3J0bGFuZCwgT1IgOTcyMjEsIFVTQSJmImQKFAoSCc3RxVPVC5VUERnNIFjZZXCGEhQKEgnN0cVT1QuVVBEZzSBY2WVwhhoUChIJI5fXAYAJlVQR702FKPNrelgaFAoSCQcNb2iACZVUERNjOIxWnfOZIgoN4GwgGxXESNm2",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Southwest Highland Parkway & Southwest Upland Drive",
+        "short_name": "SW Highland Pkwy & SW Upland Dr",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "Southwest Hills",
+        "short_name": "Southwest Hills",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97221",
+        "short_name": "97221",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-14T13:02:51.582Z"
+  },
+  "southeast clinton street & southeast 82nd avenue|portland|or": {
+    "success": true,
+    "coordinates": [
+      -122.578701,
+      45.5034302
+    ],
+    "displayName": "SE Clinton St & SE 82nd Ave, Portland, OR 97206, USA",
+    "placeId": "EjRTRSBDbGludG9uIFN0ICYgU0UgODJuZCBBdmUsIFBvcnRsYW5kLCBPUiA5NzIwNiwgVVNBImYiZAoUChIJt_u6SUyglVQRwJkudIjcd4ASFAoSCbf7uklMoJVUEcCZLnSI3HeAGhQKEgmdPEzYtaGVVBERz_0MvgqSMhoUChIJY4BZ3fWflVQR9x7FCB8EBhkiCg2-RR8bFX7577Y",
+    "locationType": "GEOMETRIC_CENTER",
+    "addressComponents": [
+      {
+        "long_name": "Southeast Clinton Street & Southeast 82nd Avenue",
+        "short_name": "SE Clinton St & SE 82nd Ave",
+        "types": [
+          "intersection"
+        ]
+      },
+      {
+        "long_name": "South Tabor",
+        "short_name": "South Tabor",
+        "types": [
+          "neighborhood",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Portland",
+        "short_name": "Portland",
+        "types": [
+          "locality",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Multnomah County",
+        "short_name": "Multnomah County",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Oregon",
+        "short_name": "OR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "United States",
+        "short_name": "US",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "97206",
+        "short_name": "97206",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "cachedAt": "2026-12-14T13:02:58.736Z"
   }
 }
